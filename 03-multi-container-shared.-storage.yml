@@ -11,10 +11,10 @@ spec:
       image: nginx:1.14.2
       volumeMounts:
         - mountPath: /usr/share/nginx/html
-          name: sv_nginx
+          name: sample-storage-volume
     - name: busybox
       image: busybox:latest
       command: ["sleep", "3600"]
       volumeMounts:
         - mountPath: /opt
-          name: sv_busybox
+          name: sample-storage-volume
