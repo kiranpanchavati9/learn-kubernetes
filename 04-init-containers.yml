@@ -15,7 +15,7 @@ spec:
   initContainers:
     - name: busybox
       image: busybox:latest
-      command: ["sleep", "3600"]
+      command: ["sh", "-c", "echo 'Created by the init container' > /opt/index.html"]
       volumeMounts:
         - mountPath: /opt
           name: sample
