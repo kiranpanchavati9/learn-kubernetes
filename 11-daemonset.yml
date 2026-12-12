@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: daemon-01
+  labels:
+    app: guestbook
+    tier: daemon
+spec:
+  selector:
+    matchLabels:
+      tier: daemon
+  template:
+    metadata:
+      labels:
+        tier: daemon
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.27
