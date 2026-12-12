@@ -6,3 +6,15 @@ spec:
   containers:
     - name: sample
       image: docker.io/kiranpanchavati/ephmeral-practice
+
+
+## Debug from another pod
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: debug
+spec:
+  containers:
+    - name: nginx
+      image: nginx:1.14.2
