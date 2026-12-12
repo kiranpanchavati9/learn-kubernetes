@@ -16,5 +16,6 @@ metadata:
   name: debug
 spec:
   containers:
-    - name: nginx
-      image: nginx:1.14.2
+    - name: debug
+      image: curlimages/curl:latest
+      command: ["sleep", "36000"]
