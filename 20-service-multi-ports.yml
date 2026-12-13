@@ -23,7 +23,9 @@ spec:
       image: kiranpanchavati/multi-ports
       ports:
         - containerPort: 3000
+          name: pod1
         - containerPort: 4000
+          name: pod2
 
 # Here, NGINX is acting as our backend application and listening on port 80.
 
